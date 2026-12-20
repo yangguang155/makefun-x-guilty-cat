@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d/yangguang155/makefun-x-guilty-cat/rank.svg)](https://make.fun/bounty/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d)
 [![reward](https://make.fun/badge/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d/yangguang155/makefun-x-guilty-cat/reward.svg)](https://make.fun/bounty/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d)
 
-The mug is on its side, the coffee is everywhere, the pawprints lead straight to him — and the orange cat sits primly upright, whistling with averted side-eye, one paw still raised and dripping coffee, whiskers splashed. Behind him the dog points and screams the accusation he is pretending not to hear. Completely wordless: the denial is in the face.
+The mug is on its side, the coffee is everywhere, the pawprints lead straight to him — and the orange cat sits primly upright, whistling with averted side-eye, one paw still raised and dripping coffee, whiskers splashed. Behind him the dog points and screams the accusation he is pretending not to hear. Completely wordless: the whole denial is in the face.
 
 ## Run
 
